@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Six_pack_in_30_days/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Six_pack_in_30_days/"><img src="https://hits.sh/github.com/smartworldarafath/Six_pack_in_30_days.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/graphs/traffic"><img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/visits/Six_pack_in_30_days.svg" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Six_pack_in_30_days?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
 
