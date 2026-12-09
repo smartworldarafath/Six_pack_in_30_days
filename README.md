@@ -15,10 +15,15 @@
 [![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge)](build_apk.bat)
 [![Architecture](https://img.shields.io/badge/UI-Native%20XML%20Views-orange?style=for-the-badge)](#architecture--enhancements)
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Six_pack_in_30_days/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Six_pack_in_30_days/"><img src="https://hits.sh/github.com/smartworldarafath/Six_pack_in_30_days.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Six_pack_in_30_days?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 </div>
 
 ---
-
 
 <div align="center">
 
@@ -43,13 +48,6 @@
 </p>
 
 </div>
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Six_pack_in_30_days/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Six_pack_in_30_days/"><img src="https://hits.sh/github.com/smartworldarafath/Six_pack_in_30_days.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Six_pack_in_30_days/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Six_pack_in_30_days?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## 📋 Overview
 
